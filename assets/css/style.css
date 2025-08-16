@@ -1,0 +1,84 @@
+/* CSS Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box; */
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+
+a {
+    color: #fff;
+    text-decoration: none;
+}
+
+li {
+    list-style: none;
+}
+
+nav {
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px 0;
+}
+
+nav ul {
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+
+/* Hero */
+
+#hero {
+    background-color: #ddd;
+    height: 80vh;
+    display: flex;
+    position: relative;
+    align-items: center;
+}
+
+#hero .hero-content {
+    margin-left: 200px;
+}
+
+#hero .hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+#hero .hero-content a {
+    background-color: #000;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+#hero .hero-content a:hover {
+    background-color: #FFF;
+    color: #000;
+}
+
+#hero .hero-image {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+
+}
+
+/* Hero End */
+
+/* @media screen and (max-width: 768px) {
+    #hero {
+        background-color: pink;
+    }
+} */
